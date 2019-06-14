@@ -1,5 +1,8 @@
 Welcome to the robotiq wiki!
 
+Installation tutorial: `http://wiki.ros.org/robotiq`
+Usage tutorial: `http://wiki.ros.org/robotiq/Tutorials/Control%20of%20a%202-Finger%20Gripper%20using%20the%20Modbus%20RTU%20protocol%20%28ros%20kinetic%20and%20newer%20releases%29`
+
 # Installation and setup
 Create a workspace and src folder, then:
 
