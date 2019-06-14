@@ -8,7 +8,7 @@ Create a workspace and src folder, then:
 
 `git clone https://github.com/dsquez/robotiq.git`
 
-This is a source. You will need to `rosdep install` or something like that to build the workspace.
+This is a source. You will need to `rosdep install` or something like that to be able to build the workspace.
 
 You need to get these dependencies:
 `rosdep install robotiq_modbus_tcp`
